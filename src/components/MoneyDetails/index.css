@@ -1,0 +1,62 @@
+/* Container for the 3 Cards */
+.money-details-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* Common Image and Text Styles */
+.imgIcons {
+  width: 60px;
+  height: 60px;
+  margin-right: 20px;
+}
+
+.details-text {
+  color: #475569;
+  font-size: 14px;
+  margin: 0 0 5px 0;
+}
+
+.details-money {
+  color: #1e293b;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Individual Card Styles */
+.balance-item {
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  border-width: 1px;
+  border-style: solid;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Specific Colors */
+.items1 {
+  background-color: #ecfccb;
+  border-color: #84cc16;
+}
+
+.items2 {
+  background-color: #cffafe;
+  border-color: #06b6d4;
+}
+
+.items3 {
+  background-color: #ede9fe;
+  border-color: #7c3aed;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+  .money-details-container {
+    flex-direction: column;
+  }
+}
